@@ -1,0 +1,9 @@
+# Ignore build output
+Output/
+*.epub
+*.pdf
+*.docx
+
+# OS junk
+.DS_Store
+Thumbs.db

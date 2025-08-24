@@ -1,0 +1,72 @@
+/* ===== FormatForge Modern EPUB Theme ===== */
+
+body {
+  font-family: "EB Garamond", "Garamond", Georgia, serif;
+  line-height: 1.6;
+  margin: 0 auto;
+  max-width: 38em;
+  font-size: 1em;
+  color: #222;
+}
+
+h1, h2, h3 {
+  font-family: "EB Garamond", "Garamond", serif;
+  text-align: center;
+  margin: 3em 0 1.5em 0;
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2em;
+  border-bottom: 2px solid #ccc;
+  padding-bottom: 0.2em;
+}
+
+h2 {
+  font-size: 1.5em;
+}
+
+p {
+  text-indent: 1.5em;
+  margin: 0.5em 0;
+}
+
+p + p {
+  text-indent: 1.5em; /* standard book style */
+}
+
+blockquote {
+  margin: 2em 3em;
+  font-style: italic;
+  color: #444;
+}
+
+blockquote cite {
+  display: block;
+  text-align: right;
+  font-variant: small-caps;
+  margin-top: 0.5em;
+  color: #333;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #aaa;
+  margin: 2em auto;
+  width: 40%;
+}
+
+.chapter,
+h1.chapter-title {
+  page-break-before: always;
+  text-align: center;
+  font-size: 2em;
+  margin: 3em 0 2em 0;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 1em auto;
+}

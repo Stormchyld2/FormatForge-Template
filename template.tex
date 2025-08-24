@@ -1,0 +1,74 @@
+% ===== FormatForge Modern Print Template =====
+\documentclass[12pt]{book}
+
+% === Trim size ===
+\usepackage[paperwidth=6in, paperheight=9in,
+            top=1in, bottom=1in,
+            inner=1in, outer=0.8in]{geometry}
+
+% === Fonts ===
+\usepackage{fontspec}
+% Main body font with fallback
+\setmainfont{EB Garamond}[
+  Ligatures=TeX,
+  UprightFont = *-Regular,
+  ItalicFont  = *-Italic,
+  BoldFont    = *-Bold,
+  BoldItalicFont = *-Bold Italic
+]
+\newfontfamily\headingfont{EB Garamond}[Ligatures=TeX,
+  UprightFont = *-Regular,
+  ItalicFont  = *-Bold
+]
+
+% === Chapter heading style ===
+\usepackage{titlesec}
+\titleformat{\chapter}[display]
+  {\centering\normalfont\headingfont\Huge}
+  {Chapter \thechapter}
+  {1ex}
+  {\Huge}
+\titlespacing*{\chapter}{0pt}{40pt}{30pt} % spacing before/after chapters
+
+% === Line spacing ===
+\usepackage{setspace}
+\setstretch{1.2}
+
+% === Paragraphs ===
+\usepackage{parskip}
+\setlength{\parindent}{1.5em}
+\setlength{\parskip}{0pt}
+
+% === Header/footer ===
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small Author Name}     % left page header
+\fancyhead[RO]{\small \rightmark}      % right page header
+\fancyfoot[C]{\thepage}                % page number centered bottom
+
+% === Links / TOC bookmarks ===
+\usepackage[hidelinks]{hyperref}
+
+% === Drop Caps (optional) ===
+% To enable drop caps at the beginning of chapters/sections,
+% uncomment the following lines:
+%
+% \usepackage{lettrine}
+% \renewcommand{\LettrineFontHook}{\headingfont}
+% Example usage in your markdown/LaTeX:
+% \lettrine[lines=3]{T}{his} is the first sentence of your chapter.
+
+% === Document Body ===
+\begin{document}
+
+\frontmatter
+% Front matter (title page, copyright, dedication, etc.)
+
+\mainmatter
+$body$
+
+\backmatter
+% Back matter (acknowledgments, about the author, index, etc.)
+
+\end{document}
